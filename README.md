@@ -4,6 +4,8 @@ Single-page brand website for **AdvanMind Technology Limited** — built with Re
 
 > What you can imagine can be achieved!
 
+**Live:** https://stamhkg.github.io/mywebsite/
+
 ## Features
 
 - Immersive "assistant at work" hero: mountain backdrop, arched portrait, glass AI-activity card, editorial display typography
@@ -20,6 +22,7 @@ npm install
 npm run dev        # start dev server (http://localhost:5173)
 npm run build      # production build → dist/
 npm run preview    # serve the production build
+npm run deploy     # build + publish to GitHub Pages (gh-pages branch)
 ```
 
 ## Debug tooling (Playwright)

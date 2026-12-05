@@ -110,6 +110,17 @@ export function IconHeartPulse({ className = 'h-6 w-6' }) {
   );
 }
 
+export function IconStethoscope({ className = 'h-6 w-6' }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...stroke}>
+      <path d="M5 3.5v5.2a4.6 4.6 0 0 0 9.2 0V3.5" />
+      <path d="M5 3.5h2.2M9.8 3.5H12" />
+      <path d="M9.6 13.3v3.1a4.5 4.5 0 0 0 9 0v-1.7" />
+      <circle cx="18.6" cy="12.6" r="2.1" />
+    </svg>
+  );
+}
+
 export function IconRoute({ className = 'h-6 w-6' }) {
   return (
     <svg viewBox="0 0 24 24" className={className} {...stroke}>

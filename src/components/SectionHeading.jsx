@@ -22,7 +22,7 @@ export default function SectionHeading({
       </Reveal>
 
       <Reveal delay={90}>
-        <h2 className="mt-4 font-display text-3xl font-bold leading-[1.12] tracking-tight text-ink dark:text-mist sm:text-4xl lg:text-[2.75rem]">
+        <h2 className="mt-4 text-balance font-display text-3xl font-bold leading-[1.12] tracking-tight text-ink dark:text-mist sm:text-4xl lg:text-[2.75rem]">
           {title}
         </h2>
       </Reveal>
